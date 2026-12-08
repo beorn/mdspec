@@ -4,14 +4,14 @@
     {
       "name": "removely",
       "repository": "beorn/bearly",
-      "commit": "6045a7f141dba812c4add6d7c52cafa5213ef537",
+      "commit": "87ffc2009bae965fd3db4bbb773a7d7f3d56290b",
       "directory": "packages/removely",
       "pack": true
     },
     {
       "name": "@silvery/commander",
       "repository": "beorn/silvery",
-      "commit": "b956cf1ea635e8572179aaae1f4cc38f465a53bd",
+      "commit": "560e33e790cd6fbe637dfcbf1b0bdab6688cfed9",
       "directory": "packages/commander",
       "pack": true
     },
@@ -31,7 +31,7 @@
     {
       "name": "loggily",
       "repository": "beorn/loggily",
-      "commit": "1918304aa42492f484353fbb113ed7b839ab360f",
+      "commit": "dcd22a3d660b2980ed5de038d98955ca4116953c",
       "pack": true
     }
   ]
